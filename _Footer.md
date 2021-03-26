@@ -1,0 +1,1 @@
+"Don't change the world in one day; build a foundation for the first day, and use that as a step stone for something great the second."
