@@ -1,6 +1,6 @@
 ## Test page
 
-This is a test page imported from the previous wiki containing useful formatting information.
+This is a test page imported from the previous wiki (courtesy of Francisco Grisanti) containing useful formatting information.
 
 ---
 __Advertisement :)__
