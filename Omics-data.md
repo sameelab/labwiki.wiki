@@ -17,3 +17,7 @@ This page documents resources for omics data.
 ### Multiomics
 * [UCSC Xena](https://xena.ucsc.edu/)   A collection of multi-omics data in cancer
 * [ICGC Data Portal](https://dcc.icgc.org/)   A collection of cancer genomics data including ICGC, UCSC, et al. 
+
+### Potentially outdated
+
+This tab is currently empty; however, if a data resource seems potentially useful but may be outdated, feel free to post them here.
