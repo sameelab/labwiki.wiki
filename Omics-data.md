@@ -6,7 +6,7 @@ This page documents resources for omics data.
 * [HGMD](hgmd.cf.ac.uk/ac/index.php)   The Human Gene Mutation Database, the most comprehensive pathogenic variant database. Note that data is behind *paywall*
 * [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/)   NIH's collection of variant annotations
 * [GWAS Catalog](https://www.ebi.ac.uk/gwas/docs/about)   A collection of GWAS variants, many of which not in ClinVar or HGMD; coordinates are in hg38
-* [DisGeNET](https://www.disgenet.org/home/)   A collection of pathologic variant annotations; note that ref/alt alleles are NOT documented
+* [DisGeNET](https://www.disgenet.org/home/)   A collection of pathologic variant annotations, data is a superset of ClinVar/GWAS Catalog. Note that ref/alt alleles are NOT documented
 
 ### Epigenetis/Epigenomics
 * [ENCODE](https://www.encodeproject.org/)   The mighty ENCODE Consortium data portal
