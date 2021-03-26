@@ -1,4 +1,4 @@
-## Test page
+## Formatting guide
 
 This is a test page imported from the previous wiki (courtesy of Francisco Grisanti) containing useful formatting information.
 
