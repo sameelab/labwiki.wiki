@@ -7,6 +7,7 @@ This page documents resources for omics data.
 * [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/)   NIH's collection of variant annotations
 * [GWAS Catalog](https://www.ebi.ac.uk/gwas/docs/about)   A collection of GWAS variants, many of which not in ClinVar or HGMD; coordinates are in hg38
 * [DisGeNET](https://www.disgenet.org/home/)   A collection of pathologic variant annotations, data is a superset of ClinVar/GWAS Catalog. Note that ref/alt alleles are NOT documented
+* [CADD](https://cadd.gs.washington.edu/)   Combined Annotation Dependent Depletion, arguably the best single-metric pathogenicity prediction score especially for coding variants
 
 ### Epigenetis/Epigenomics
 * [ENCODE](https://www.encodeproject.org/)   The mighty ENCODE Consortium data portal
@@ -20,4 +21,5 @@ This page documents resources for omics data.
 
 ### Potentially outdated
 
-This tab is currently empty; however, if a data resource seems potentially useful but may be outdated, feel free to post them here.
+This tab is for useful but potentially outdated data repositories; please document alternative ways to obtain it.
+* [GBshape](http://rohsdb.cmb.usc.edu/GBshape/)   Genome Browser tracks for whole-genome DNA shapes; can be generated with DNAshapeR alternatively
