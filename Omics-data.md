@@ -19,6 +19,10 @@ This page documents resources for omics data.
 * [UCSC Xena](https://xena.ucsc.edu/)   A collection of multi-omics data in cancer
 * [ICGC Data Portal](https://dcc.icgc.org/)   A collection of cancer genomics data including ICGC, UCSC, et al. 
 
+### Individual datasets
+
+* [DNA bendability](https://doi.org/10.1038/s41586-020-03052-3)   A paper for measuring 50-bp DNA cyclizability/bendability in yeast
+
 ### Potentially outdated
 
 This tab is for useful but potentially outdated data repositories; please document alternative ways to obtain it.
