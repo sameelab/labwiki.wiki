@@ -23,6 +23,7 @@ This page documents resources for omics data.
 ### Individual datasets
 
 * [DNA bendability](https://doi.org/10.1038/s41586-020-03052-3)   A paper for measuring 50-bp DNA cyclizability/bendability in yeast
+* [Network papers](https://docs.google.com/document/d/1DXzAC-Zbv9Bh1N-wNGnCn2UfJqWC-_DnzKqSKew99fw/edit)   Shared document for network papers
 
 ### Potentially outdated
 
