@@ -1,5 +1,5 @@
 ## Samee Lab Wiki
-#### Last updated: 4/3/2021
+#### Last updated: 4/4/2021
 
 Welcome to the Samee Lab wiki! This wiki will include data and resources for the lab as well as public usage.
 
@@ -12,6 +12,8 @@ Welcome to the Samee Lab wiki! This wiki will include data and resources for the
 [**Omics data**](https://github.com/sameelab/labwiki/wiki/Omics-data)
 
 [**Tools and packages**](https://github.com/sameelab/labwiki/wiki/Tools-and-packages)
+
+[**Tutorials**](https://github.com/sameelab/labwiki/wiki/Tutorials)
 
 ---
 
